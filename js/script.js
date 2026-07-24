@@ -212,7 +212,7 @@ if (isHomePage && container) {
         { file: 'models/nikon.glb',      scaleD: 3.0, scaleM: 2.3, dX: -3.0, dY: 0, mX: 0,    mY: 1,  rotateY: 0, url: 'concert.html' },
         
         // Feuerzeug 1: Desktop Mitte links | Mobile: Mitte links
-        { file: 'models/feuerzeug.glb',  scaleD: 3.0, scaleM: 2.5, dX: -1.2, dY: 0, mX: -1.4, mY: -1.1,    rotateY: 0, url: 'design.html' },
+        { file: 'models/feuerzeug.glb',  scaleD: 3.0, scaleM: 2.5, dX: -1.2, dY: 0, mX: -1.5, mY: -1.1,    rotateY: 0, url: 'design.html' },
         
         // Feuerzeug 2: Desktop Mitte rechts | Mobile: Mitte rechts
         { file: 'models/feuerzeug.glb',  scaleD: 3.0, scaleM: 2.5, dX: -0.5,  dY: 0, mX: -1.0,  mY: -1.1,    rotateY: Math.PI, url: 'design.html' },
