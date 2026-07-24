@@ -219,7 +219,7 @@ if (isHomePage && container) {
         
         // Sketchbook: Desktop ganz rechts | Mobile: Unten Mitte
         { file: 'models/sketchbook.glb', scaleD: 3.8, scaleM: 2.9, dX: 1.3,  dY: 0, mX: 0,    mY: -3.0, rotateY: Math.PI, url: 'art.html' },
-        { file: 'models/ball.glb', scaleD: 4.5, scaleM: 2.5, dX: 3.4,  dY: 0, mX: 0.4,    mY: -1.1, url: 'sports.html' }
+        { file: 'models/ball.glb', scaleD: 4.5, scaleM: 2.5, dX: 3.4,  dY: 0, mX: 0.6,    mY: -0.4, url: 'sports.html' }
     ];
 
     const interactiveObjects = [];
