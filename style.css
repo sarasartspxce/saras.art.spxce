@@ -158,6 +158,25 @@ main{
     border-radius:15px;
 }
 
+/* CONCERT GALLERY (Pinterest/Masonry Style) */
+.concert-gallery {
+    display: block;
+    column-count: 4; 
+    column-gap: 20px;
+}
+
+.concert-gallery img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px; 
+    
+    /* 👇 Das ist der Fix gegen den Versatz am oberen Rand 👇 */
+    display: inline-block; 
+    vertical-align: top;
+    
+    break-inside: avoid; 
+}
+
 /* RESPONSIVE */
 
 @media(max-width:900px){
@@ -177,6 +196,9 @@ main{
 
     .nav-left{
         gap:15px;
+    }
+    .concert-gallery {
+        column-count: 3;
     }
 }
 
@@ -229,6 +251,16 @@ main{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(175px,1fr));
     gap:20px;}
+
+    .concert-gallery {
+        column-count: 2;
+        column-gap: 15px;
+    }
+
+    .concert-gallery img {
+        margin-bottom: 15px;
+        border-radius: 10px;
+    }
 }
 
 .lightbox{
